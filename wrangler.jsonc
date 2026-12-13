@@ -1,9 +1,9 @@
 {
   // Cloudflare Workers – phục vụ thư mục public dưới dạng trang tĩnh, không cần build
-  "name": "ho-t-ch-t",
+  "name": "hoatchat",
   "compatibility_date": "2025-12-01",
   "assets": {
-    "directory": "./public",
+    "directory": "./",
     "not_found_handling": "single-page-application"
   }
 }
